@@ -1,0 +1,1 @@
+CREATE TABLE `wabiskills`.`user` (`id` INT NOT NULL AUTO_INCREMENT , `first_name` VARCHAR(50) NOT NULL , `last_name` VARCHAR(50) NOT NULL , `email` VARCHAR(50) NOT NULL , `password` VARCHAR(255) NOT NULL , `phone` VARCHAR(40) NOT NULL , `comments` TEXT NOT NULL , `status` VARCHAR(20) NOT active,`created_at` TIMESTAMP NOT NULL , PRIMARY KEY (`id`)) ENGINE = InnoDB; 
